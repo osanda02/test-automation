@@ -11,7 +11,7 @@ Playwright-based automated testing for the Chat Sinhala transliteration function
 
 **1. Clone the repository**
 ```
-git clone <your-repo-url>
+git clone - https://github.com/osanda02/test-automation.git
 cd test_automation
 ```
 
